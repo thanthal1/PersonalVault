@@ -1,0 +1,12 @@
+name: PersonalVault
+main: thanthal.personalvault.PersonalVault
+version: 1.0
+api-version: 1.21
+commands:
+  pv:
+    description: Opens your personal vault
+    usage: /pv
+permissions:
+  personalvault.use:
+    description: Allows use of /pv command
+    default: true
